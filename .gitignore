@@ -1,0 +1,9 @@
+# Entornos virtuales
+.venv/
+__pycache__/
+
+# Archivos de Streamlit
+.streamlit/
+
+# No subir archivos pesados
+*.joblib
